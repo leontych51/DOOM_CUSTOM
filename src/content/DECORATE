@@ -168,3 +168,40 @@ actor PhotoRifleman : ZombieMan 31004
     Goto See
   }
 }
+
+actor PhotoShotgunner : ShotgunGuy 31005
+{
+  Health 60
+  Scale 0.333333
+  Tag "Дробовик"
+  States
+  {
+  Spawn:
+    SHG4 AB 10 A_Look
+    Loop
+  See:
+    SHG4 AABBCCDD 4 A_Chase
+    Loop
+  Missile:
+    SHG4 E 10 A_FaceTarget
+    SHG4 F 8 Bright A_SPosAttack
+    SHG4 E 8
+    Goto See
+  Pain:
+    SHG4 G 3
+    SHG4 G 3 A_Pain
+    Goto See
+  Death:
+    SHG4 H 5
+    SHG4 I 5 A_Scream
+    SHG4 J 5 A_NoBlocking
+    SHG4 K 5
+    SHG4 L -1
+    Stop
+  XDeath:
+    Goto Death
+  Raise:
+    SHG4 KJIH 5
+    Goto See
+  }
+}
