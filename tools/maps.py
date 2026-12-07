@@ -149,11 +149,11 @@ class Level:
         self.place(self.key,key)
         self.start=self.center('start')
         self.place(self.start,1)
-        balcony=plus(self.center(spec['lift']),(0,1),2)
-        self.place(balcony,2014 if self.level==1 else 17)
         next_room=self.center(spec['routes'][0][1])
         x,y=self.start
         self.things[-1]=(x*UNIT+56,y*UNIT+56,int(math.degrees(math.atan2(next_room[1]-y,next_room[0]-x)))%360,1,7)
+        balcony=plus(self.center(spec['lift']),(0,1),2)
+        self.place(balcony,2014 if self.level==1 else 17)
         weapon=spec['weapon']
         # Each chapter supports pistol starts. The major weapon is directly in the arrival room.
         self.distribute('start',[weapon,2001 if weapon!=2001 else 2007,2008,2049,2018,2011,2048])
@@ -166,7 +166,7 @@ class Level:
                 self.place(self.center(name),31002)
                 self.distribute(name,[2004,17,17,17,2006,2012,2012,2019,2035])
             else:
-                foes=[3004,3001,(9,6),(3001,4)]
+                foes=[3004,31003 if name not in ('vault','end') else 3001,(9,6),(3001,4)]
                 if self.level>1 or name in ('vault','end'): foes.append(31001)
                 if self.level>=3: foes.extend([(65,6),3001])
                 self.distribute(name,foes)

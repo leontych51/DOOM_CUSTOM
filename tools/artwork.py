@@ -114,6 +114,18 @@ def animate(base, phase, stride, attack=0, recoil=0):
 def monsters():
     crop,face=actual_face()
     poses=angles(face)
+    export_monster_frames(poses, 'warden', 'WARD')
+    board=Image.new('RGB',(960,440),'#19201e')
+    board.paste(crop.resize((306,385),Image.Resampling.LANCZOS),(9,20))
+    pixel=crisp(face.resize((145,193),BOX),100).resize((276,367),NEAREST)
+    board.paste(pixel,(335,25),pixel)
+    sprite=poses[0].resize((335,335),NEAREST)
+    board.paste(sprite,(622,56),sprite)
+    board.save(ART/'likeness.png')
+    return poses
+
+
+def export_monster_frames(poses, folder, prefix):
     for direction,base in enumerate(poses,1):
         for frame,phase,stride,attack,recoil in [
                 ('A',0,0,0,0),('B',.6,1,0,0),('C',1,5,0,0),('D',0,5,0,0),
@@ -126,20 +138,12 @@ def monsters():
                 for x in (23,124):
                     d.polygon([(x-7,75),(x-2,72),(x,65),(x+2,71),(x+8,72),(x+3,75),(x,81)],fill='#ff5832')
                     d.ellipse((x-2,71,x+2,75),fill='#fff5be')
-            export(out,'sprites/warden/WARD'+frame+str(direction)+'.png',(74,144))
+            export(out,'sprites/'+folder+'/'+prefix+frame+str(direction)+'.png',(74,144))
         for frame,tilt,ratio in [('O',-10,.87),('P',-32,.67),('Q',-65,.51),('R',-87,.42)]:
             fallen=base.rotate(tilt,NEAREST,expand=True)
             fallen=fallen.crop(fallen.getbbox())
             fallen=fallen.resize((fallen.width,round(fallen.height*ratio)),NEAREST)
-            export(fallen,'sprites/warden/WARD'+frame+str(direction)+'.png',(fallen.width//2,fallen.height-2))
-    board=Image.new('RGB',(960,440),'#19201e')
-    board.paste(crop.resize((306,385),Image.Resampling.LANCZOS),(9,20))
-    pixel=crisp(face.resize((145,193),BOX),100).resize((276,367),NEAREST)
-    board.paste(pixel,(335,25),pixel)
-    sprite=poses[0].resize((335,335),NEAREST)
-    board.paste(sprite,(622,56),sprite)
-    board.save(ART/'likeness.png')
-    return poses
+            export(fallen,'sprites/'+folder+'/'+prefix+frame+str(direction)+'.png',(fallen.width//2,fallen.height-2))
 
 
 def weapons():
