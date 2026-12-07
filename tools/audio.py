@@ -99,6 +99,8 @@ def build():
     for gender in ('male','female','other'):
         cfg+=f'$playersound player {gender} *fist HXFIST\n'
         for pct in (25,50,75,100): cfg+=f'$playersound player {gender} *pain{pct} HXPAIN\n'
+    (OUT/'sounds/PATVOICE.mp3').write_bytes((OUT.parents[1]/'monster2_sound.mp3').read_bytes())
+    cfg+='\npatrol/voice PATVOICE\n$limit patrol/voice 1\n'
     (OUT/'SNDINFO').write_text(cfg,encoding='utf8')
 if __name__=='__main__': build()
 

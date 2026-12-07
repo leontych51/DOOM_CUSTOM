@@ -5,7 +5,7 @@ import json
 import random
 
 from PIL import Image,ImageDraw,ImageFont,ImageEnhance
-import artwork, audio, maps, patrol
+import artwork, audio, maps, patrol, third
 
 ROOT=artwork.ROOT
 OUT=artwork.OUT
@@ -146,6 +146,7 @@ def pack():
 if __name__=='__main__':
     artwork.monsters()
     patrol.build()
+    third.build()
     artwork.weapons()
     audio.build()
     maps.build()

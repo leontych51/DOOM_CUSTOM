@@ -60,7 +60,7 @@ def cell(sheet, i):
     return sheet.crop((round(i%4*w/4),round(i//4*h/2),round((i%4+1)*w/4),round((i//4+1)*h/2)))
 
 
-def angles(face):
+def angles(face, red_eyes=True):
     sheet=Image.open(ART/'turnaround.png').convert('RGBA')
     poses=[]
     for i in range(8):
@@ -79,7 +79,7 @@ def angles(face):
             draw=ImageDraw.Draw(tile)
             draw.ellipse((eye[0]-3,eye[1]-1,eye[0]+2,eye[1]+1),fill=(236,36,26))
         tile=crisp(tile.resize((147,147),BOX),168)
-        if i in (0,1,7):
+        if red_eyes and i in (0,1,7):
             # At gameplay resolution each iris is only two pixels wide.
             left = cx-69
             for ex,ey in [(115,354),(272,349)]:

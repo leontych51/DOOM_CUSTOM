@@ -1,13 +1,13 @@
 OS: Windows 10 (NT 10.0) Build 19045
     
-Log started: 2026-12-07 12:34:17
+Log started: 2026-12-07 14:14:25
 GZDoom version g4.14.2
 W_Init: Init WADfiles.
 adding C:/Users/Toxa/Desktop/DOOM_CUSTOM/BUILD/engine/gzdoom.pk3, 692 lumps
 adding C:/Users/Toxa/Desktop/DOOM_CUSTOM/BUILD/engine/game_support.pk3, 3308 lumps
 adding ./BUILD/data/freedoom2.wad, 3610 lumps
 adding C:/Users/Toxa/Desktop/DOOM_CUSTOM/BUILD/engine/game_widescreen_gfx.pk3, 214 lumps
-adding BUILD/data/REDLINE.pk3, 223 lumps
+adding BUILD/data/REDLINE.pk3, 522 lumps
 S_Init: Setting up sound.
 I_InitSound: Initializing OpenAL
   Opened device OpenAL Soft on Динамики (Realtek(R) Audio)
@@ -20,15 +20,12 @@ I_StartupRawPS2
 I_StartupDirectInputJoystick
 GL_VENDOR: NVIDIA Corporation
 GL_RENDERER: NVIDIA GeForce GT 710/PCIe/SSE2
-GL_VERSION: 4.6.0 NVIDIA 475.14 (Core profile)
+GL_VERSION: 4.6.0 NVIDIA 475.14
 GL_SHADING_LANGUAGE_VERSION: 4.60 NVIDIA
-
-Max. texture size: 16384
-Max. texture units: 32
-Max. varying: 124
-Max. combined shader storage blocks: 96
-Max. vertex shader storage blocks: 16
-Resolution: 1520 x 825
+GL Version parsed = 4.600000
+GL_MAX_TEXTURE_SIZE: 16384
+GLES choosing mode: GLES_MODE_OGL3
+Resolution: 760 x 412
 I_Init: Setting up machine state.
 CPU speed: 3294 MHz
 CPU Vendor ID: AuthenticAMD
@@ -43,7 +40,7 @@ G_ParseMapInfo: Load map definitions.
 Texman.Init: Init texture manager.
 ParseTeamInfo: Load team definitions.
 LoadActors: Load actor definitions.
-script parsing took 954.51 ms
+script parsing took 771.13 ms
 R_Init: Init Doom refresh subsystem.
 DecalLibrary: Load decals.
 Adding dehacked patch freedoom2.wad:DEHACKED

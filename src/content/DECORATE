@@ -90,6 +90,10 @@ actor PatrolHunter : ContainmentWarden 31003
   Scale 0.53
   PainChance 150
   Tag "Дозорный"
+  SeeSound "patrol/voice"
+  ActiveSound "patrol/voice"
+  PainSound "patrol/voice"
+  DeathSound "patrol/voice"
   DropItem "Clip" 160
   States
   {
@@ -124,6 +128,43 @@ actor PatrolHunter : ContainmentWarden 31003
     Goto Death
   Raise:
     PTRL QPO 6
+    Goto See
+  }
+}
+
+actor PhotoRifleman : ZombieMan 31004
+{
+  Health 45
+  Scale 0.333333
+  Tag "Стрелок"
+  States
+  {
+  Spawn:
+    SNTL AB 10 A_Look
+    Loop
+  See:
+    SNTL AABBCCDD 4 A_Chase
+    Loop
+  Missile:
+    SNTL E 10 A_FaceTarget
+    SNTL F 8 Bright A_PosAttack
+    SNTL E 8
+    Goto See
+  Pain:
+    SNTL G 3
+    SNTL G 3 A_Pain
+    Goto See
+  Death:
+    SNTL H 5
+    SNTL I 5 A_Scream
+    SNTL J 5 A_NoBlocking
+    SNTL K 5
+    SNTL L -1
+    Stop
+  XDeath:
+    Goto Death
+  Raise:
+    SNTL KJIH 5
     Goto See
   }
 }

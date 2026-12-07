@@ -32,3 +32,6 @@ $playersound player other *pain25 HXPAIN
 $playersound player other *pain50 HXPAIN
 $playersound player other *pain75 HXPAIN
 $playersound player other *pain100 HXPAIN
+
+patrol/voice PATVOICE
+$limit patrol/voice 1
