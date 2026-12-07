@@ -1,0 +1,34 @@
+weapons/pistol HXPIST
+weapons/shotgf HXSHOT
+weapons/chngun HXCHAIN
+weapons/rocklf HXROCKET
+weapons/plasmaf HXPLASMA
+weapons/bfgf HXENERGY
+doors/dr1_open HXDOOR
+doors/dr1_clos HXCLOSE
+doors/dr2_open HXDOOR
+doors/dr2_clos HXCLOSE
+misc/i_pkup HXITEM
+misc/w_pkup HXITEM
+complex/hum HXHUM
+warden/wake HXWAKE
+warden/down HXDOWN
+warden/hurt HXHURT
+warden/claw HXCLAW
+warden/step HXSTEP
+$ambient 1 complex/hum point 1.0 continuous 0.22
+$playersound player male *fist HXFIST
+$playersound player male *pain25 HXPAIN
+$playersound player male *pain50 HXPAIN
+$playersound player male *pain75 HXPAIN
+$playersound player male *pain100 HXPAIN
+$playersound player female *fist HXFIST
+$playersound player female *pain25 HXPAIN
+$playersound player female *pain50 HXPAIN
+$playersound player female *pain75 HXPAIN
+$playersound player female *pain100 HXPAIN
+$playersound player other *fist HXFIST
+$playersound player other *pain25 HXPAIN
+$playersound player other *pain50 HXPAIN
+$playersound player other *pain75 HXPAIN
+$playersound player other *pain100 HXPAIN

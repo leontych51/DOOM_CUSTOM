@@ -1,0 +1,73 @@
+gameinfo {
+titlepage = "TITLEPIC"
+creditpage = "TITLEPIC"
+titlemusic = "HX00"
+titletime = 3600
+intermissionmusic = "HX00"
+}
+clearepisodes
+episode MAP01 { name = "Красный контур" }
+map MAP01 "Проходная"
+{
+levelnum = 1
+next = "MAP02"
+music = "HX01"
+sky1 = "SKY1"
+par = 185
+titlepatch = "HXNAME1"
+nojump
+nocrouch
+cluster = 99
+}
+map MAP02 "Подземные лаборатории"
+{
+levelnum = 2
+next = "MAP03"
+music = "HX02"
+sky1 = "SKY1"
+par = 220
+titlepatch = "HXNAME2"
+nojump
+nocrouch
+cluster = 99
+}
+map MAP03 "Машинный зал"
+{
+levelnum = 3
+next = "MAP04"
+music = "HX03"
+sky1 = "SKY1"
+par = 255
+titlepatch = "HXNAME3"
+nojump
+nocrouch
+cluster = 99
+}
+map MAP04 "Заброшенный реактор"
+{
+levelnum = 4
+next = "MAP05"
+music = "HX04"
+sky1 = "SKY1"
+par = 290
+titlepatch = "HXNAME4"
+nojump
+nocrouch
+cluster = 99
+}
+map MAP05 "Логово смотрителя"
+{
+levelnum = 5
+next = EndPic, "HXEND"
+music = "HX05"
+sky1 = "SKY1"
+par = 325
+titlepatch = "HXNAME5"
+nojump
+nocrouch
+cluster = 99
+}
+cluster 99 {
+flat = "FLOOR4_8"
+music = "HX00"
+}

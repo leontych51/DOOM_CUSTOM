@@ -1,0 +1,131 @@
+Log started: 2026-12-07 12:49:34
+GZDoom version g4.14.2
+W_Init: Init WADfiles.
+adding C:/Users/Toxa/Desktop/DOOM_CUSTOM/BUILD/engine/gzdoom.pk3, 692 lumps
+adding C:/Users/Toxa/Desktop/DOOM_CUSTOM/BUILD/engine/game_support.pk3, 3308 lumps
+adding ./BUILD/data/freedoom2.wad, 3610 lumps
+adding C:/Users/Toxa/Desktop/DOOM_CUSTOM/BUILD/engine/game_widescreen_gfx.pk3, 214 lumps
+adding BUILD/data/REDLINE.pk3, 233 lumps
+adding qa/probe.pk3, 2 lumps
+S_Init: Setting up sound.
+I_InitSound: Initializing OpenAL
+  Opened device OpenAL Soft on Динамики (Realtek(R) Audio)
+  EFX enabled
+I_InitInput
+I_StartupMouse
+I_StartupKeyboard
+I_StartupXInput
+I_StartupRawPS2
+I_StartupDirectInputJoystick
+GL_VENDOR: NVIDIA Corporation
+GL_RENDERER: NVIDIA GeForce GT 710/PCIe/SSE2
+GL_VERSION: 4.6.0 NVIDIA 475.14
+GL_SHADING_LANGUAGE_VERSION: 4.60 NVIDIA
+GL_EXTENSIONS:
+GL Version parsed = 4.600000
+GL_MAX_TEXTURE_SIZE: 16384
+GLES choosing mode: GLES_MODE_OGL3
+Resolution: 760 x 412
+I_Init: Setting up machine state.
+CPU speed: 3294 MHz
+CPU Vendor ID: AuthenticAMD
+  Name: AMD Ryzen 3 PRO 3200GE w/ Radeon Vega Graphics 
+  Family 23 (23), Model 24, Stepping 1
+  Features: SSE2 SSE3 SSSE3 SSE4.1 SSE4.2 AVX AVX2 F16C FMA3 BMI1 BMI2 HyperThreading
+V_Init: allocate screen.
+ST_Init: Init startup screen.
+Checking cmd-line parameters...
+S_InitData: Load sound definitions.
+G_ParseMapInfo: Load map definitions.
+Texman.Init: Init texture manager.
+ParseTeamInfo: Load team definitions.
+LoadActors: Load actor definitions.
+script parsing took 1166.91 ms
+R_Init: Init Doom refresh subsystem.
+DecalLibrary: Load decals.
+Adding dehacked patch freedoom2.wad:DEHACKED
+Patch installed
+M_Init: Init menus.
+P_Init: Init Playloop state.
+ParseSBarInfo: Loading custom status bar definition.
+===========================================================================
+This is Freedoom, the free content first person shooter.
+
+Freedoom is freely redistributable under the terms of the modified BSD
+license. Check out the Freedoom website for more information:
+
+    https://freedoom.github.io/
+============================================================================
+D_CheckNetGame: Checking network game status.
+player 1 of 1 (1 nodes)
+
+----------------------------------------
+
+MAP01 - Проходная
+
+QA ENTER MAP01
+God mode on.
+No Target ON
+Blue passcard secured!
+QA PASS pickup BlueCard
+QA FPS 196.1
+QA FPS 203.2
+
+----------------------------------------
+
+MAP02 - Подземные лаборатории
+
+QA ENTER MAP02
+Game saved.
+QA FPS 92.9
+QA FPS 199.9
+QA FPS 203.4
+Yellow passcard secured!
+QA PASS pickup YellowCard
+QA FPS 219.6
+QA FPS 220.7
+
+----------------------------------------
+
+MAP03 - Машинный зал
+
+QA ENTER MAP03
+Game saved.
+QA FPS 99.3
+QA FPS 198.9
+QA FPS 216.8
+Red passcard secured!
+QA PASS pickup RedCard
+QA FPS 214.5
+QA FPS 194.9
+
+----------------------------------------
+
+MAP04 - Заброшенный реактор
+
+QA ENTER MAP04
+Game saved.
+QA FPS 93.4
+QA FPS 213.0
+QA FPS 202.1
+Blue passcard secured!
+QA PASS pickup BlueCard
+QA FPS 197.2
+QA FPS 190.0
+
+----------------------------------------
+
+MAP05 - Логово смотрителя
+
+QA ENTER MAP05
+Game saved.
+QA FPS 104.8
+QA FPS 196.5
+QA FPS 202.5
+Yellow passcard secured!
+QA PASS pickup YellowCard
+QA FPS 204.7
+Red skeleton key secured!
+QA PASS pickup RedSkull
+QA FPS 202.0
+Captured finale.png

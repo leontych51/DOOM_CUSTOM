@@ -1,0 +1,494 @@
+[
+  {
+    "name": "Проходная",
+    "code": "INTAKE",
+    "theme": "entry",
+    "key": "blue",
+    "rooms": [
+      [
+        "start",
+        -14,
+        -4,
+        3,
+        2
+      ],
+      [
+        "hub",
+        -4,
+        -4,
+        4,
+        3
+      ],
+      [
+        "dock",
+        -5,
+        8,
+        4,
+        3
+      ],
+      [
+        "vault",
+        7,
+        11,
+        3,
+        3
+      ],
+      [
+        "gantry",
+        8,
+        -4,
+        3,
+        3
+      ],
+      [
+        "end",
+        19,
+        -4,
+        3,
+        3
+      ]
+    ],
+    "routes": [
+      [
+        "start",
+        "hub"
+      ],
+      [
+        "hub",
+        "dock"
+      ],
+      [
+        "dock",
+        [
+          -5,
+          11
+        ],
+        "vault"
+      ],
+      [
+        "vault",
+        [
+          8,
+          4
+        ],
+        "gantry"
+      ],
+      [
+        "hub",
+        "gantry"
+      ]
+    ],
+    "gate": [
+      "gantry",
+      "end"
+    ],
+    "secret": [
+      "dock",
+      "W"
+    ],
+    "lift": "vault",
+    "weapon": 2001,
+    "wall": "STARTAN3",
+    "floor": "FLOOR4_8",
+    "color": "638b79"
+  },
+  {
+    "name": "Подземные лаборатории",
+    "code": "CULTURE",
+    "theme": "lab",
+    "key": "yellow",
+    "rooms": [
+      [
+        "start",
+        -8,
+        -13,
+        3,
+        2
+      ],
+      [
+        "ward",
+        -8,
+        -3,
+        3,
+        4
+      ],
+      [
+        "hub",
+        3,
+        -2,
+        4,
+        3
+      ],
+      [
+        "vault",
+        -11,
+        9,
+        3,
+        3
+      ],
+      [
+        "bio",
+        2,
+        11,
+        4,
+        3
+      ],
+      [
+        "end",
+        16,
+        -2,
+        3,
+        3
+      ]
+    ],
+    "routes": [
+      [
+        "start",
+        "ward"
+      ],
+      [
+        "ward",
+        "hub"
+      ],
+      [
+        "ward",
+        [
+          -11,
+          3
+        ],
+        "vault"
+      ],
+      [
+        "vault",
+        "bio"
+      ],
+      [
+        "bio",
+        "hub"
+      ],
+      [
+        "start",
+        [
+          3,
+          -13
+        ],
+        "hub"
+      ]
+    ],
+    "gate": [
+      "hub",
+      "end"
+    ],
+    "secret": [
+      "bio",
+      "E"
+    ],
+    "lift": "ward",
+    "weapon": 2002,
+    "wall": "COMPBLUE",
+    "floor": "FLAT1",
+    "color": "5496a1"
+  },
+  {
+    "name": "Машинный зал",
+    "code": "FOUNDRY",
+    "theme": "plant",
+    "key": "red",
+    "rooms": [
+      [
+        "start",
+        -16,
+        3,
+        3,
+        3
+      ],
+      [
+        "mill",
+        -5,
+        3,
+        4,
+        4
+      ],
+      [
+        "vault",
+        -5,
+        -11,
+        3,
+        3
+      ],
+      [
+        "hub",
+        9,
+        4,
+        4,
+        3
+      ],
+      [
+        "depot",
+        10,
+        -9,
+        4,
+        3
+      ],
+      [
+        "end",
+        9,
+        16,
+        3,
+        3
+      ]
+    ],
+    "routes": [
+      [
+        "start",
+        "mill"
+      ],
+      [
+        "mill",
+        "vault"
+      ],
+      [
+        "vault",
+        [
+          -1,
+          -14
+        ],
+        [
+          7,
+          -14
+        ],
+        "depot"
+      ],
+      [
+        "depot",
+        "hub"
+      ],
+      [
+        "mill",
+        "hub"
+      ],
+      [
+        "mill",
+        [
+          -2,
+          -3
+        ],
+        [
+          7,
+          -3
+        ],
+        "depot"
+      ]
+    ],
+    "gate": [
+      "hub",
+      "end"
+    ],
+    "secret": [
+      "depot",
+      "E"
+    ],
+    "lift": "mill",
+    "weapon": 2003,
+    "wall": "METAL2",
+    "floor": "FLOOR4_6",
+    "color": "be8d51"
+  },
+  {
+    "name": "Заброшенный реактор",
+    "code": "BREACH",
+    "theme": "reactor",
+    "key": "blue",
+    "rooms": [
+      [
+        "start",
+        0,
+        -16,
+        3,
+        2
+      ],
+      [
+        "hub",
+        0,
+        -4,
+        4,
+        4
+      ],
+      [
+        "coil",
+        -12,
+        0,
+        3,
+        3
+      ],
+      [
+        "pump",
+        12,
+        0,
+        3,
+        3
+      ],
+      [
+        "vault",
+        -10,
+        12,
+        4,
+        3
+      ],
+      [
+        "cool",
+        9,
+        13,
+        4,
+        3
+      ],
+      [
+        "end",
+        0,
+        -26,
+        3,
+        2
+      ]
+    ],
+    "routes": [
+      [
+        "start",
+        "hub"
+      ],
+      [
+        "hub",
+        "coil"
+      ],
+      [
+        "hub",
+        "pump"
+      ],
+      [
+        "coil",
+        "vault"
+      ],
+      [
+        "vault",
+        [
+          -2,
+          15
+        ],
+        "cool"
+      ],
+      [
+        "cool",
+        "pump"
+      ],
+      [
+        "hub",
+        [
+          0,
+          9
+        ],
+        "cool"
+      ]
+    ],
+    "gate": [
+      "start",
+      "end"
+    ],
+    "secret": [
+      "coil",
+      "W"
+    ],
+    "lift": "pump",
+    "weapon": 2004,
+    "wall": "BROWN96",
+    "floor": "FLOOR5_1",
+    "color": "bc5c45"
+  },
+  {
+    "name": "Логово смотрителя",
+    "code": "CUSTODIAN",
+    "theme": "lair",
+    "key": "yellow",
+    "rooms": [
+      [
+        "start",
+        -17,
+        -8,
+        3,
+        3
+      ],
+      [
+        "hub",
+        -6,
+        -8,
+        4,
+        3
+      ],
+      [
+        "crypt",
+        -6,
+        6,
+        4,
+        3
+      ],
+      [
+        "vault",
+        6,
+        10,
+        3,
+        3
+      ],
+      [
+        "silo",
+        7,
+        -6,
+        3,
+        3
+      ],
+      [
+        "end",
+        21,
+        -6,
+        5,
+        4
+      ]
+    ],
+    "routes": [
+      [
+        "start",
+        "hub"
+      ],
+      [
+        "hub",
+        "crypt"
+      ],
+      [
+        "crypt",
+        [
+          -1,
+          10
+        ],
+        "vault"
+      ],
+      [
+        "vault",
+        "silo"
+      ],
+      [
+        "hub",
+        "silo"
+      ]
+    ],
+    "gate": [
+      "silo",
+      "end"
+    ],
+    "secret": [
+      "crypt",
+      "W"
+    ],
+    "lift": "silo",
+    "weapon": 2006,
+    "wall": "GSTONE1",
+    "floor": "DEM1_5",
+    "color": "97674f"
+  }
+]

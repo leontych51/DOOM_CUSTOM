@@ -1,0 +1,24 @@
+ListMenu "MainMenu" {
+StaticPatch 59, 9, "HXMENU"
+StaticPatch 79, 19, "M_DOOM"
+Position 99, 60
+LineSpacing 17
+TextItem "Новая игра", "n", "PlayerclassMenu"
+TextItem "Продолжить", "l", "LoadGameMenu"
+TextItem "Сохранить", "s", "SaveGameMenu"
+TextItem "Настройки", "o", "OptionsMenu"
+TextItem "Управление", "c", "CustomizeControls"
+TextItem "Выход", "q", "QuitMenu"
+}
+ListMenu "MainMenuTextOnly" {
+StaticPatch 59, 9, "HXMENU"
+StaticPatch 79, 19, "M_DOOM"
+Position 99, 60
+LineSpacing 17
+TextItem "Новая игра", "n", "PlayerclassMenu"
+TextItem "Продолжить", "l", "LoadGameMenu"
+TextItem "Сохранить", "s", "SaveGameMenu"
+TextItem "Настройки", "o", "OptionsMenu"
+TextItem "Управление", "c", "CustomizeControls"
+TextItem "Выход", "q", "QuitMenu"
+}
