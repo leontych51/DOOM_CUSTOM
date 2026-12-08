@@ -5,7 +5,7 @@ import json
 import random
 
 from PIL import Image,ImageDraw,ImageFont,ImageEnhance
-import artwork, audio, maps, patrol, third, fourth
+import artwork, audio, maps, patrol, third, fourth, new_faces
 
 ROOT=artwork.ROOT
 OUT=artwork.OUT
@@ -18,6 +18,17 @@ def font(name,size):
 
 
 def screens():
+    death = Image.new('RGBA',(1200,200))
+    draw = ImageDraw.Draw(death)
+    face = font('times.ttf',108)
+    text = 'НА КАЗАРМУ!'
+    spacing = 12
+    width = sum(face.getlength(char) for char in text) + spacing*(len(text)-1)
+    x = (1200-width)/2
+    for char in text:
+        draw.text((x,36),char,font=face,fill='#98221e')
+        x += face.getlength(char)+spacing
+    artwork.export(death,'graphics/HXDEATH.png')
     back=Image.open(ROOT/'art/reactor.png').convert('RGB').resize((640,360),Image.Resampling.BOX)
     for name in ('TITLEPIC','HXEND','INTERPIC'):
         im=back.copy()
@@ -115,7 +126,7 @@ def screens():
 
 
 def metadata():
-    lines=['gameinfo {','titlepage = "TITLEPIC"','creditpage = "TITLEPIC"',
+    lines=['gameinfo {','AddEventHandlers = "BarracksDeathScreen"','titlepage = "TITLEPIC"','creditpage = "TITLEPIC"',
            'titlemusic = "HX00"','titletime = 3600','intermissionmusic = "HX00"','}',
            'clearepisodes','episode MAP01 { name = "Красный контур" }']
     for i,spec in enumerate(SPECS,1):
@@ -148,6 +159,7 @@ if __name__=='__main__':
     patrol.build()
     third.build()
     fourth.build()
+    new_faces.build()
     artwork.weapons()
     audio.build()
     maps.build()

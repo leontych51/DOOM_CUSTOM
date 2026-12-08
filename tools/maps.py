@@ -168,7 +168,7 @@ class Level:
             else:
                 foes=[31004,31003 if name not in ('vault','end') else 3001,(31005,7),(3001,4)]
                 if self.level>1 or name in ('vault','end'): foes.append(31001)
-                if self.level>=3: foes.extend([(65,6),3001])
+                if self.level>=3: foes.extend([(31006,7),3001])
                 self.distribute(name,foes)
             self.distribute(name,[14001])
         # Every exit sits inside a dead-end airlock. Its end wall is a use switch.

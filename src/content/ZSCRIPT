@@ -1,0 +1,35 @@
+version "4.10"
+
+class BarracksDeathScreen : EventHandler
+{
+    ui double deathStarted;
+    ui bool showing;
+
+    override void RenderOverlay(RenderEvent e)
+    {
+        let pawn = players[consoleplayer].mo;
+        if (!pawn || pawn.health > 0)
+        {
+            showing = false;
+            return;
+        }
+        double now = MSTimeF();
+        if (!showing)
+        {
+            deathStarted = now;
+            showing = true;
+        }
+        double fade = clamp((now - deathStarted - 300) / 1200, 0.0, 1.0);
+        int width = Screen.GetWidth();
+        int height = Screen.GetHeight();
+        Screen.Dim(0, fade * 0.48, 0, 0, width, height);
+        int bandHeight = int(height * 0.24);
+        Screen.Dim(0, fade * 0.40, 0, (height-bandHeight)/2, width, bandHeight);
+        let title = TexMan.CheckForTexture("HXDEATH", TexMan.Type_Any);
+        double titleWidth = min(width * 0.78, height * 1.35);
+        double titleHeight = titleWidth / 6;
+        Screen.DrawTexture(title, false, (width-titleWidth)/2, (height-titleHeight)/2,
+            DTA_DestWidth, int(titleWidth), DTA_DestHeight, int(titleHeight),
+            DTA_Alpha, fade);
+    }
+}

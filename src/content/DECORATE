@@ -54,28 +54,50 @@ actor CoreCustodian : ContainmentWarden 31002
 {
   Health 1500
   Speed 14
-  Height 104
-  Radius 37
-  Scale 0.81
+  Height 144
+  Radius 44
+  Scale 1.05
   Mass 1500
   PainChance 38
   +BOSS
   +NORADIUSDMG
   DropItem "RedSkull" 256
-  Tag "Смотритель ядра"
+  Tag "Властитель ядра"
   States
   {
+  Spawn:
+    BOS5 AB 9 A_Look
+    Loop
+  See:
+    BOS5 CDEF 3 A_Chase
+    TNT1 A 0 A_CheckSight("See")
+    BOS5 GHIJ 2 A_Chase
+    Loop
   Missile:
-    WARD K 12 A_FaceTarget
-    WARD L 3 Bright A_CustomMissile("CacodemonBall",70,-16,-7)
-    WARD L 3 Bright A_CustomMissile("CacodemonBall",70,0,0)
-    WARD L 3 Bright A_CustomMissile("CacodemonBall",70,16,7)
-    WARD M 10
+    BOS5 K 12 A_FaceTarget
+    BOS5 L 3 Bright A_CustomMissile("CacodemonBall",70,-16,-7)
+    BOS5 L 3 Bright A_CustomMissile("CacodemonBall",70,0,0)
+    BOS5 L 3 Bright A_CustomMissile("CacodemonBall",70,16,7)
+    BOS5 M 10
+    Goto See
+  Pain:
+    BOS5 N 4 A_Pain
+    Goto See
+  Death:
+    BOS5 O 5 A_Scream
+    BOS5 P 5 A_NoBlocking
+    BOS5 Q 7
+    BOS5 R -1
+    Stop
+  XDeath:
+    Goto Death
+  Raise:
+    BOS5 QPO 6
     Goto See
   Melee:
-    WARD K 6 A_FaceTarget
-    WARD L 4 A_CustomMeleeAttack(27,"warden/claw")
-    WARD M 6
+    BOS5 K 6 A_FaceTarget
+    BOS5 L 4 A_CustomMeleeAttack(27,"warden/claw")
+    BOS5 M 6
     Goto See
   }
 }
@@ -204,4 +226,42 @@ actor PhotoShotgunner : ShotgunGuy 31005
     SHG4 KJIH 5
     Goto See
   }
+}
+
+actor PhotoGunner : ChaingunGuy 31006
+{
+ Health 90
+ Scale 0.333333
+ Tag "Пулемётчик"
+ States
+ {
+ Spawn:
+  GUN4 AB 10 A_Look
+  Loop
+ See:
+  GUN4 AABBCCDD 3 A_Chase
+  Loop
+ Missile:
+  GUN4 E 10 A_FaceTarget
+ Fire:
+  GUN4 FE 4 Bright A_CPosAttack
+  GUN4 F 1 A_CPosRefire
+  Goto Fire
+ Pain:
+  GUN4 G 3
+  GUN4 G 3 A_Pain
+  Goto See
+ Death:
+  GUN4 H 5
+  GUN4 I 5 A_Scream
+  GUN4 J 5 A_NoBlocking
+  GUN4 KL 5
+  GUN4 M -1
+  Stop
+ XDeath:
+  Goto Death
+ Raise:
+  GUN4 MLKJIH 5
+  Goto See
+ }
 }
